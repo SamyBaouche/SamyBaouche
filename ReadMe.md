@@ -2,7 +2,7 @@
 
 Software Engineering co-op student at Concordia University and **FinOps Cloud Engineering Intern at Intact**, working across **Cloud, Infra & AI**.
 
-I build systems that run themselves: infrastructure that repairs its own incidents, AI services that scale to zero when idle, and pipelines that ship every change with a single `git push`. Everything is measured, versioned and documented.
+I'm most interested in where **cloud, infrastructure and AI** meet: designing cloud platforms that are reliable and cost-aware, automating the infrastructure that runs them, and bringing AI, and increasingly machine learning, into production on top of them.
 
 Open to **Summer 2027 internships** (4 or 8 months, from May 2027) in Cloud, Infrastructure, Platform, DevOps, Solutions Architecture, AI/ML and MLOps. Bilingual, French and English.
 
