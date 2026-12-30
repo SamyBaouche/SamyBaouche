@@ -75,6 +75,6 @@ Open to **Summer 2027 internships** (4 or 8 months, from May 2027) in Cloud, Inf
 
 ## 🏆 Certifications & Awards
 
-- **AWS Certified Cloud Practitioner (CLF-C02)** and **AI Practitioner (AIF-C01)**, expected January 2027
+- **AWS Certified Cloud Practitioner (CLF-C02)** and **AI Practitioner (AIF-C01)**, January 2027
 - **AWS Certified Solutions Architect – Associate (SAA-C03)**, expected March 2027
 - **1st Place (Beginner), Interac CTF**, @HACK 2026 (March 2026)
