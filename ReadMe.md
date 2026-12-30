@@ -1,10 +1,10 @@
 ## 💫 About Me
 
-Software Engineering co-op student at Concordia University and **FinOps Intern at Intact**, working across **Cloud, Infra & AI**.
+Software Engineering co-op student at Concordia University and **FinOps Cloud Engineering Intern at Intact**, working across **Cloud, Infra & AI**.
 
-I build systems that run themselves: infrastructure that recovers from failures on its own, deploys with a single `git push`, and AI systems that are measured, versioned and shipped like any other production service.
+I build systems that run themselves: infrastructure that repairs its own incidents, AI services that scale to zero when idle, and pipelines that ship every change with a single `git push`. Everything is measured, versioned and documented.
 
-Open to **Summer 2027 internships** (4 or 8 months) in Cloud, Infrastructure, Platform, DevOps, Solutions Architecture, AI/ML and MLOps. Bilingual, French and English.
+Open to **Summer 2027 internships** (4 or 8 months, from May 2027) in Cloud, Infrastructure, Platform, DevOps, Solutions Architecture, AI/ML and MLOps. Bilingual, French and English.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samybaouche/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samy.baouche@gmail.com)
@@ -15,11 +15,11 @@ Open to **Summer 2027 internships** (4 or 8 months) in Cloud, Infrastructure, Pl
 
 ## 🚀 Featured Projects
 
-- **[NeuroOps](https://github.com/SamyBaouche/neuroops)** · *Infra & SRE*: self-healing Go service on Kubernetes (AWS, Terraform, Helm, Argo CD). Recovers from pod failures in **26 s (p95)**, cut the error rate during failures by **38%** through SLO-driven failure-injection tests, and deploys with a **single `git push`** via GitOps.
-- **[Mimic](MIMIC_REPO_URL)** · *AI & ML*: open-source agent on **PyPI** that learns a web task from a single demonstration (**30/30 rows** on a Django admin it was never built for). A fine-tuned MiniLM cross-encoder cut UI repair time from **8.4 s to 7.7 ms**, and an XGBoost risk model reduced failed actions by **83%**, tracked in MLflow.
-- **[Partyverse](PARTYVERSE_REPO_URL)** · *Cloud native*: real-time multiplayer game (React, Node.js, TypeScript) on Azure with sub-**50 ms** p95 latency, a **1-minute** GitLab CI/CD pipeline (Docker, Bicep, OIDC, **86%** coverage), running at **$0/month** idle.
+- **[NeuroOps](https://github.com/SamyBaouche/neuroops)** · *Infra, Cloud & AI Infra*: open-source Go operator that auto-repairs Kubernetes incidents through GitOps in **2.9 min on average with 0 of 1,660 requests lost**, opening fix PRs in **under 100 s** (GitHub Actions, Argo CD, Helm). Runs on a **$0.16/hour** AWS platform built in Terraform with **zero static keys** and **10 ADRs**, and serves a **14B LLM** on GPUs at **367 tokens/s** from a scale-to-zero inference platform (vLLM, KEDA, Karpenter).
+- **[Mimic](https://github.com/SamyBaouche/mimic)** · *AI, ML & MLOps*: open-source AI agent on **PyPI** that reads documents with a local vision LLM and fills web forms on its own, reaching **97.4% field accuracy** on 300 real scanned receipts. A fine-tuned MiniLM model cut UI repair time from **8.4 s to 7.7 ms**, an A/B-tested XGBoost model reduced failed actions by **83%**, and **340+ tests** run on every commit.
+- **[Bikeless](https://gitlab.com/SamyBaouche)** · *Full stack, Cloud native Azure & ML*: bike-share availability app (React, Node.js, PostgreSQL) on an event-driven Azure platform (Container Apps, Bicep), with a machine learning pipeline for empty-station alerts. Release time cut by **59%** with GitLab CI (Docker, tests, security scans).
 
-<sub>Earlier work: [tfguard](https://github.com/SamyBaouche/tfguard) (Terraform plan reviewer) · [zero-trust-cloud](https://github.com/SamyBaouche/zero-trust-cloud) (policy engine on AWS)</sub>
+<sub>Earlier work: [Partyverse](https://github.com/SamyBaouche/partyverse) (real-time game on Azure) · [tfguard](https://github.com/SamyBaouche/tfguard) (Terraform plan reviewer) · [zero-trust-cloud](https://github.com/SamyBaouche/zero-trust-cloud) (policy engine on AWS)</sub>
 
 ---
 
@@ -31,6 +31,7 @@ Open to **Summer 2027 internships** (4 or 8 months) in Cloud, Infrastructure, Pl
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
+![KEDA](https://img.shields.io/badge/KEDA-326CE5?style=for-the-badge)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -51,6 +52,7 @@ Open to **Summer 2027 internships** (4 or 8 months) in Cloud, Infrastructure, Pl
 ![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+![vLLM](https://img.shields.io/badge/vLLM-30A2FF?style=for-the-badge)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 
 ### 🖥️ Languages
@@ -73,7 +75,6 @@ Open to **Summer 2027 internships** (4 or 8 months) in Cloud, Infrastructure, Pl
 
 ## 🏆 Certifications & Awards
 
-- **AWS Certified Solutions Architect – Associate (SAA-C03)**, expected March 2027
 - **AWS Certified Cloud Practitioner (CLF-C02)** and **AI Practitioner (AIF-C01)**, expected January 2027
-- **LFS162: Introduction to DevOps and Site Reliability Engineering**, The Linux Foundation (Sept. 2026)
+- **AWS Certified Solutions Architect – Associate (SAA-C03)**, expected March 2027
 - **1st Place (Beginner), Interac CTF**, @HACK 2026 (March 2026)
