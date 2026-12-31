@@ -1,6 +1,6 @@
 ## 💫 About Me
 
-Software Engineering co-op student at Concordia University and **Cloud FinOps Engineering Intern at Intact**, working across **Cloud, Infra & AI**.
+Software Engineering co-op student at Concordia University and **FinOps Intern at Intact**, working across **Cloud, Infra & AI**.
 
 I'm most interested in where **cloud, infrastructure and AI** meet: designing cloud platforms that are reliable and cost-aware, automating the infrastructure that runs them, and bringing AI, and increasingly machine learning, into production on top of them.
 
